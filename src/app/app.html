@@ -1,0 +1,69 @@
+<div class="albion-ui">
+  <div class="header-tab">
+    <h2>EQUIPAMIENTO DEL AVENTURERO</h2>
+  </div>
+
+  <div class="scroll-container">
+    <h3 class="section-title"><i class="icon-head"></i> CABEZA: HÁBITOS</h3>
+    <div class="grid-inventario">
+      <div class="item-slot">
+        <div class="item-icon-container t8-frame">
+          <img src="https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET1.png" alt="Habito">
+        </div>
+        <div class="item-input-wrapper">
+          <label>Hábito de Erudito</label>
+          <input type="number" [(ngModel)]="inventario.habitos.mercenario" (input)="validarLimite()">
+        </div>
+      </div>
+      </div>
+
+    <h3 class="section-title"><i class="icon-body"></i> CUERPO: CHAQUETAS</h3>
+    <div class="grid-inventario">
+      <div class="item-slot">
+        <div class="item-icon-container t8-frame">
+          <img src="https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png" alt="Chaqueta">
+        </div>
+        <div class="item-input-wrapper">
+          <label>Chaqueta de Mercenario</label>
+          <input type="number" [(ngModel)]="inventario.chaquetas.mercenario" (input)="validarLimite()">
+        </div>
+      </div>
+    </div>
+
+    <h3 class="section-title"><i class="icon-feet"></i> PIES: ZAPATOS</h3>
+    <div class="grid-inventario">
+      <div class="item-slot">
+        <div class="item-icon-container t8-frame">
+          <img src="https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET1.png" alt="Zapatos">
+        </div>
+        <div class="item-input-wrapper">
+          <label>Zapatos de Mercenario</label>
+          <input type="number" [(ngModel)]="inventario.zapatos.mercenario" (input)="validarLimite()">
+        </div>
+      </div>
+    </div>
+
+    <h3 class="section-title"><i class="icon-weapon"></i> ARMA: ESPADAS</h3>
+    <div class="grid-inventario">
+      <div class="item-slot">
+        <div class="item-icon-container t8-frame">
+          <img src="https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png" alt="Espadon">
+        </div>
+        <div class="item-input-wrapper">
+          <label>Espadón</label>
+          <input type="number" [(ngModel)]="inventario.espadas.espadon" (input)="validarLimite()">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel-inferior">
+    <div class="stats-panel">
+      <div class="stat-row">
+        <span class="stat-label">Nivel de Objeto (Spec):</span>
+        <span class="stat-value">{{ resultado || 0 }}</span>
+      </div>
+    </div>
+    <button class="btn-albion" (click)="calcular()">ACTUALIZAR ESTADÍSTICAS</button>
+  </div>
+</div>
